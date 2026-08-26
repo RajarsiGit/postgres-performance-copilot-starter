@@ -1,0 +1,16 @@
+{
+  "name": "postgres-performance-copilot",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace @pgcopilot/api run dev",
+    "dev:collector": "npm --workspace @pgcopilot/collector run dev",
+    "build": "npm run build --workspaces"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

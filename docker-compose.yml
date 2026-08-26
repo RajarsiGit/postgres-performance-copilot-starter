@@ -1,0 +1,14 @@
+services:
+  control-plane-db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: copilot
+      POSTGRES_PASSWORD: copilot
+      POSTGRES_DB: copilot
+    ports:
+      - "55432:5432"
+    volumes:
+      - copilot-db:/var/lib/postgresql
+
+volumes:
+  copilot-db:
